@@ -1,0 +1,20 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+dbs/
+video/
+.main.py.swp
+
+# Vim / Neovim
+*.swp
+*.swo
+*.swn
+*.swm
+*.swx
